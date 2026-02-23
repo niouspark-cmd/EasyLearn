@@ -21,7 +21,7 @@ import SecurityGate from './components/SecurityGate';
 
 
 const App: React.FC = () => {
-  // Initialize Piper TTS on app startup alone (downloads voice model if needed)
+  // Initialize Piper TTS on this app startup alone (downloads voice model if needed)
   useEffect(() => {
     // 1. Preload Piper voice model in background
     PiperService.initialize().catch(err => {
